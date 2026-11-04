@@ -1,0 +1,91 @@
+:root {
+  /* Brand Culinary Color Palette */
+  --color-surface: #fff8f6;
+  --color-surface-dim: #e8d6d0;
+  --color-surface-bright: #fff8f6;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fff1ec;
+  --color-surface-container: #fdeae3;
+  --color-surface-container-high: #f7e4de;
+  --color-surface-container-highest: #f1dfd8;
+  --color-on-surface: #231916;
+  --color-on-surface-variant: #56423b;
+  --color-inverse-surface: #392e2a;
+  --color-inverse-on-surface: #ffede7;
+  --color-outline: #89726a;
+  --color-outline-variant: #ddc1b7;
+  --color-flour-dust: #e8ddd0;
+
+  /* Primary: Terracotta Proof */
+  --color-primary: #9b4017;
+  --color-primary-hover: #7f2b02;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #bb572d;
+  --color-on-primary-container: #fffbff;
+  --color-primary-fixed: #ffdbce;
+  --color-primary-fixed-dim: #ffb599;
+  --color-on-primary-fixed: #370e00;
+
+  /* Secondary: Crust Caramel */
+  --color-secondary: #934b19;
+  --color-secondary-hover: #753401;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ffa26a;
+  --color-on-secondary-container: #783603;
+  --color-secondary-fixed: #ffdbc9;
+  --color-secondary-fixed-dim: #ffb68c;
+  --color-on-secondary-fixed: #321200;
+
+  /* Tertiary: Ferment Sage */
+  --color-tertiary: #466343;
+  --color-tertiary-hover: #314d2f;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #5e7c5a;
+  --color-on-tertiary-container: #f7fff1;
+  --color-tertiary-fixed: #caecc3;
+  --color-tertiary-fixed-dim: #aecfa8;
+  --color-on-tertiary-fixed: #062107;
+
+  /* Error / Status */
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  /* Typography Scales */
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Space Grotesk', monospace, sans-serif;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --gutter: 1.5rem;
+  --gutter-sm: 1rem;
+  --gutter-lg: 2rem;
+  --margin: 2rem;
+  --margin-sm: 1rem;
+  --margin-lg: 3rem;
+
+  /* Border Radii */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+
+  /* Elevation & Tactile Shadows */
+  --shadow-subtle: 0 1px 4px rgba(44, 34, 30, 0.04);
+  --shadow-level-1: 0 2px 8px -2px rgba(44, 34, 30, 0.06);
+  --shadow-level-2: 0 12px 28px -4px rgba(44, 34, 30, 0.10);
+  --shadow-modal: 0 20px 40px -8px rgba(44, 34, 30, 0.25);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+}
