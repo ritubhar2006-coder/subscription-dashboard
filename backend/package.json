@@ -4,6 +4,9 @@
   "description": "Backend REST API for Levain & Crumb Sourdough Operations & Member Fulfillment",
   "main": "src/server.js",
   "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",

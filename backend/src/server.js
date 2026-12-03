@@ -47,6 +47,14 @@ if (fs.existsSync(frontendDist)) {
     }
     res.sendFile(path.join(frontendDist, 'index.html'));
   });
+} else {
+  app.get('/', (req, res) => {
+    res.json({
+      success: true,
+      service: 'Levain & Crumb Bakehouse Operations API',
+      health: '/api/health'
+    });
+  });
 }
 
 // 404 Handler for undefined API routes
